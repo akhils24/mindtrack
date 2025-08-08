@@ -1,0 +1,8 @@
+numpy==1.24.4
+sentencepiece
+huggingface-hub
+scipy
+streamlit
+transformers==4.31.0
+torch==2.0.1
+

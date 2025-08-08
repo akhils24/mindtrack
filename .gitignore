@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+
+# VSCode or PyCharm
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env
+*.venv/
+.sap/
+venv/
+env/
+.sandbox/
+
+# Data and logs
+*.csv
+*.json
+*.db
+*.log
+data/
+
+# Hugging Face API keys or secrets
+secrets/
+api_keys.txt
+
+# Streamlit or Hugging Face temp files
+.streamlit/
+output/
+
+# Jupyter
+.ipynb_checkpoints
